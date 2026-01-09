@@ -1,0 +1,3 @@
+If you see nginx HTML 404, you are not even hitting the API
+
+If you see JSON error, you reached the API but data/logic is wrong
